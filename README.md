@@ -96,17 +96,25 @@ Without a terminal flag, the loop never ends—unless the decoder is configured 
 
 **This is how a tiny image can contain massive data.**
 Not by storing it, but by **generating** it.
+## 🌀 The Accident (Storage → Sharing)
+
+Since every file's CPU instructions are unique like hashes. Collisions are impossible. This guarantees the Extraction Loop works flawlessly.
+
+But it also revealed something unexpected: **the plaintext HexQR code can be used as a standalone code to generate entire files.**
+
+This was a complete accident. The original intention was purely storage. I never set out to disrupt distribution. But HexQR ended up overthrowing torrents (using the HexQR image) and magnet links (using the plaintext HexQR code).
+
+Honestly, I had originally planned to build a next‑generation torrent project called **"meu"** that prioritized sender and receiver anonymity. But when my HDD started failing, I delayed that project. **What happened next is history! Cause you get it, I don't have to explain it.**
 
 ## 🛡️ Ownership & Intent
 
 I asked ChatGPT if it had heard of this idea—it said no. That confirmed what I already suspected: this is original.
 
-But I don't have money for patents. I don't have the intention to lock this behind legal walls. As I promised in my bio.
+But I don't have the intention to lock this behind legal walls. As I promised in my bio.
 
 I just want:
 - My data to survive for centuries.
 - To stop worrying about corrupted hard drives.
-- To share this freely with anyone who needs it.
 
 **But I will not tolerate someone stealing this, slapping a patent on it, and making me pay for my own idea.**
 
@@ -119,5 +127,5 @@ So I am publishing my idea now—before I even finish the code. This is my ancho
 ---
 
 **Signed:** kitsu-hash  
-**Date:** 2026-07-31  
+**Date:** 2026-08-02  
 **Commit:** GPG-signed
